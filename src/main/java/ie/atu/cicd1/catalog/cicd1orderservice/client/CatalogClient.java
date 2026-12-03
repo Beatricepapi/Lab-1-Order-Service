@@ -7,8 +7,8 @@ import org.springframework.web.bind.annotation.PathVariable;
 
 @FeignClient(
         name = "catalog-service",
-        url = "${catalog.service.url}"
-)
+        url = "${catalog.service.url}")
+
 public interface CatalogClient {
 
     @GetMapping("/products/{id}")
